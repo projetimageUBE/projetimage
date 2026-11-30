@@ -8,13 +8,13 @@ Application graphique modulaire conçue pour constituer, gérer et enrichir des 
 
 ## Aperçu de l'interface
 
-![Capture 1](screenshots/sc1.png)
+![Capture 1](sc1.png)
 *sc1.png — Interface d'annotation et gestion des classes*
 
-![Capture 2](screenshots/sc2.png)
+![Capture 2](sc2.png)
 *sc2.png — Prévisualisation de l'augmentation et répartition des classes*
 
-![Capture 3](screenshots/sc3.png)
+![Capture 3](sc3.png)
 *sc3.png — Résultats et statistiques de génération*
 
 ---
